@@ -15,4 +15,4 @@ litellm:
 
 Inject `LiteLlm\Client\LiteLlmClientInterface`. Named clients are services `litellm.client.<name>`; choose with Symfony's `#[Autowire(service: 'litellm.client.embeddings')]`.
 
-Version 0.1.0 is not published yet; see the monorepository root README for local Composer path installation. No Flex recipe is published. Complete documentation is distributed in `docs/` in release archives. MIT licensed.
+See the [repository README](https://github.com/marakushev/litellm-php/blob/v0.1.0/README.md) for local Composer path installation. No Flex recipe is published. Complete documentation is distributed in `docs/` in release archives. MIT licensed.
